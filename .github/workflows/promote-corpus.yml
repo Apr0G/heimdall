@@ -74,7 +74,7 @@ jobs:
           done
           echo "Release requested by ${{ github.actor }} at $(date -u +%FT%TZ) for export $EXPORT_ID"
 
-      - uses: aws-actions/configure-aws-credentials@e6de054238d6b7531b4efff3b6587d9aade6a06c # v6.2.3
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: arn:aws:iam::000000000000:role/heimdall-gha-deploy
           aws-region: us-east-1
